@@ -1,0 +1,18 @@
+# Data (large, and not ours to redistribute)
+creditcard.csv
+creditcard.xlsx
+*.csv
+*.xlsx
+
+# Generated outputs
+figs/
+results.json
+test_predictions.csv
+new_transactions_scored.csv
+train_test_accuracy.csv
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
